@@ -1,0 +1,1 @@
+## A typing test inspired by MonkeyType
